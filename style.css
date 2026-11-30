@@ -1,0 +1,185 @@
+
+/* PENGATURAN DASAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #f1f5f9;
+    line-height: 1.5;
+}
+
+/* HEADER */
+.header {
+    background: #172554;
+    color: white;
+    padding: 32px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+h1 {
+    margin: 4px 0;
+    font-size: 36px;
+}
+
+.eyebrow {
+    color: #67e8f9;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.subtitle {
+    margin: 6px 0 0;
+    color: #dbeafe;
+}
+
+.user-status {
+    background: #e0f2fe;
+    color: #075985;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* AREA UTAMA */
+.container {
+    width: min(1050px, 92%);
+    margin: 28px auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* KARTU FITUR */
+.panel {
+    background: white;
+    border: 1px solid #dbe3ef;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 3px 12px #0f172a0b;
+}
+
+.panel h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    color: #172554;
+}
+
+.hint {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+/* FORM */
+.form-grid {
+    display: grid;
+    gap: 12px;
+}
+
+label {
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+    background: white;
+}
+
+/* TOMBOL */
+button {
+    border: 0;
+    background: #0f766e;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #115e59;
+}
+
+button.secondary {
+    background: #475569;
+    margin-top: 8px;
+}
+
+/* PESAN */
+.message {
+    min-height: 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.success {
+    color: #047857;
+}
+
+.error {
+    color: #b91c1c;
+}
+
+/* DAFTAR PEMINJAMAN DAN NOTIFIKASI */
+.booking-item,
+.notification-item {
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    background: #f8fafc;
+    border-left: 4px solid #0f766e;
+}
+
+.booking-item strong,
+.notification-item strong {
+    display: block;
+}
+
+.empty {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+/* TAMPILAN TAMBAHAN */
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    padding: 10px 20px 30px;
+}
+
+/* RESPONSIVE UNTUK HP */
+@media (max-width: 700px) {
+    .header {
+        display: block;
+    }
+
+    .user-status {
+        display: inline-block;
+        margin-top: 14px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+}

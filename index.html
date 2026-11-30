@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workflow Tim - Peminjaman Ruangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div>
+      <p class="eyebrow">PROYEK KOLABORASI GITHUB</p>
+      <h1>Sistem Peminjaman Ruangan</h1>
+      <p class="subtitle">Demo empat fitur: Login, Peminjaman, Validasi Jadwal, dan Notifikasi.</p>
+    </div>
+    <div id="userStatus" class="user-status">Belum login</div>
+  </header>
+
+  <main class="container">
+    <section class="panel" id="loginSection">
+      <h2>1. Login (Developer A)</h2>
+      <p class="hint">Akun demo: <b>admin</b> / <b>12345</b>. Ini hanya simulasi pembelajaran.</p>
+      <form id="loginForm" class="form-grid">
+        <label>Username
+          <input id="username" type="text" placeholder="Masukkan username" required>
+        </label>
+        <label>Password
+          <input id="password" type="password" placeholder="Masukkan password" required>
+        </label>
+        <button type="submit">Login</button>
+      </form>
+      <p id="loginMessage" class="message" aria-live="polite"></p>
+      <button id="logoutButton" class="secondary hidden" type="button">Logout</button>
+    </section>
+
+    <section class="panel">
+      <h2>2. Form Peminjaman (Developer B)</h2>
+      <p class="hint">Login terlebih dahulu sebelum mengajukan peminjaman.</p>
+      <form id="bookingForm" class="form-grid">
+        <label>Nama peminjam
+          <input id="borrowerName" type="text" placeholder="Nama lengkap" required>
+        </label>
+        <label>Ruangan
+          <select id="room">
+            <option value="Lab Komputer">Lab Komputer</option>
+            <option value="Ruang Meeting">Ruang Meeting</option>
+            <option value="Ruang Kelas">Ruang Kelas</option>
+          </select>
+        </label>
+        <label>Tanggal peminjaman
+          <input id="bookingDate" type="date" required>
+        </label>
+        <label>Waktu
+          <select id="bookingTime">
+            <option value="08.00–10.00">08.00–10.00</option>
+            <option value="10.00–12.00">10.00–12.00</option>
+            <option value="13.00–15.00">13.00–15.00</option>
+          </select>
+        </label>
+        <button type="submit">Ajukan Peminjaman</button>
+      </form>
+      <p id="bookingMessage" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <h2>3. Validasi Jadwal (Developer C)</h2>
+      <p class="hint">Demo ini menolak Sabtu/Minggu dan jadwal ruangan yang sudah dipesan.</p>
+      <div id="bookingList" class="booking-list">
+        <p class="empty">Belum ada peminjaman.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>4. Notifikasi (Developer D)</h2>
+      <div id="notificationList" class="notifications">
+        <p class="empty">Belum ada notifikasi.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Praktik Git &amp; GitHub — workflow-tim</footer>
+  <script src="app.js"></script>
+</body>
+</html>
